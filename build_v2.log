@@ -1,0 +1,39 @@
+
+> tawana@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.5 (Turbopack)
+
+  Creating an optimized production build ...
+Error: Cannot apply unknown utility class `shadow-[0_0_15px_rgba(0,`
+    [at onInvalidCandidate (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:21:1511)]
+    [at Te (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:16:36326)]
+    [at C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:21:355]
+    [at Rr (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:3:1718)]
+    [at _ (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:3:1377)]
+    [at $e (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:21:172)]
+    [at un (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:38:294)]
+    [at async cn (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\tailwindcss\dist\lib.js:38:631)]
+    [at async Xr (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\@tailwindcss\node\dist\index.js:10:3417)]
+    [at async I (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\@tailwindcss\postcss\dist\index.js:10:3977)]
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\Administrator\.gemini\antigravity\scratch\tawana\src\app\globals.css:1:1: Cannot apply unknown utility class `shadow-[0_0_15px_rgba(0,`
+    at Input.error (node_modules/postcss/lib/input.js:135:16) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\node_modules_fe693df6._.js:4651:22]
+    at Root.error (node_modules/postcss/lib/node.js:146:32) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\node_modules_fe693df6._.js:928:38]
+    [at Object.Once (C:\Users\Administrator\.gemini\antigravity\scratch\tawana\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    at async LazyResult.runAsync (node_modules/postcss/lib/lazy-result.js:293:11) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\node_modules_fe693df6._.js:6206:21]
+    at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\[root-of-the-server]__51225daf._.js:146:36]
+    at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\[root-of-the-server]__974941ed._.js:443:31]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.js [Server Component]
+
+
+    at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\[root-of-the-server]__51225daf._.js:146:36])
+    at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23) [C:\Users\Administrator\.gemini\antigravity\scratch\tawana\.next\build\chunks\[root-of-the-server]__974941ed._.js:443:31])

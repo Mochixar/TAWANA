@@ -1,0 +1,11 @@
+Debugger listening on ws://127.0.0.1:57130/ebc282ca-0192-4760-aab0-95e5be984ce1
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Testing /api/chat...
+Chat Response: { reply: 'I am TAWANA. My systems are nominal.' }
+
+Testing /api/upload...
+Upload Response: { message: 'Upload successful' }
+
+Γ£à API Verification Successful
+Waiting for the debugger to disconnect...
